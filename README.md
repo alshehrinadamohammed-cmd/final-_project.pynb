@@ -1,2 +1,4 @@
 # final-_project.pynb
-final project 
+finx=("Hello,students! congratulations on finishing the course")
+print(x)al project 
+
